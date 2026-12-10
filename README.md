@@ -21,3 +21,4 @@ Everything in this repository is public once it is published. Do not add passwor
 ## Credits and license
 
 Based on the community edition of "The H Portfolio Template" by Ameer Hamza, released under the MIT License. See [LICENSE](LICENSE).
+
