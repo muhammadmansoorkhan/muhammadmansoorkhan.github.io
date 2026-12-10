@@ -16,7 +16,7 @@ window.PORTFOLIO = {
   alternatePortrait: '',
   links: {
     whatsapp: '',
-    instagram: '',
+    instagram: 'https://www.instagram.com/mansoorthedeveloper/',
     linkedin: 'https://www.linkedin.com/in/itsmuhammadmansoorkhan',
     github: 'https://github.com/muhammadmansoorkhan'
   },
